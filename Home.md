@@ -1,7 +1,7 @@
 Welcome to the lcas_hardware wiki!
 
 # GNSS sensors
-## Novatel Smart6-L antenna
+## Novatel SMART6-L antenna
 Rusty and Thorvald are both equipped with a smart GNSS antenna [SMART6-L](https://www.novatel.com/products/smart-antennas/smart6-l/) by NovAtel. A lot of useful information about the device can be found at [lefebure.com](http://lefebure.com/products/novatel-smart6l/).
 
 
