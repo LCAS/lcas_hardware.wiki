@@ -7,6 +7,9 @@ Rusty and Thorvald are both equipped with a smart GNSS antenna [SMART6-L](https:
 ## Emilid Reach: 
 https://github.com/LCAS/lcas_hardware/wiki/Connecting-Emlid-Reach-GPS
 
+## Septentrio Altus NR2:
+https://github.com/LCAS/lcas_hardware/wiki/Connecting-Septentrio-Altus-NR2
+
 ## Septentrio AstreRX4: 
 https://github.com/LCAS/lcas_hardware/wiki/Connecting-Septentrio-AstreRx-4
 
