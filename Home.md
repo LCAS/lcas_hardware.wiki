@@ -13,5 +13,8 @@ https://github.com/LCAS/lcas_hardware/wiki/Connecting-Septentrio-Altus-NR2
 ## Septentrio AstreRX4: 
 https://github.com/LCAS/lcas_hardware/wiki/Connecting-Septentrio-AstreRx-4
 
+## Xsens MtG-710
+
+
 
 
